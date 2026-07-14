@@ -393,7 +393,7 @@ class CVSStockBalanceQuantityReport:
 				"options": "Item",
 				"width": 100,
 			},
-			{"label": _("Item Name"), "fieldname": "item_name", "width": 150},
+			{"label": _("Item Name"), "fieldname": "item_name", "width": 350},
 			{
 				"label": _("Item Group"),
 				"fieldname": "item_group",
