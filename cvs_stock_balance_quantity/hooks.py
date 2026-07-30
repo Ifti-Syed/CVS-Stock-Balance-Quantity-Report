@@ -1,6 +1,6 @@
 app_name = "cvs_stock_balance_quantity"
 app_title = "CVS Stock Balance Quantity"
-app_publisher = "CVS HVAC"
+app_publisher = "Iftikhar Hussain Syed"
 app_description = "Stock Balance report variant with value/valuation columns removed"
 app_email = "iftikhar.hussain@cvshvac.com"
 app_license = "Proprietary"

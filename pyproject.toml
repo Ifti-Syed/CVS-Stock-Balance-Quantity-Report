@@ -1,7 +1,7 @@
 [project]
 name = "cvs_stock_balance_quantity"
 authors = [
-    { name = "CVS HVAC", email = "iftikhar.hussain@cvshvac.com" }
+    { name = "Iftikhar Hussain Syed", email = "iftikhar.hussain@cvshvac.com" }
 ]
 description = "Stock Balance report variant with value/valuation columns removed"
 requires-python = ">=3.10"
